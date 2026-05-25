@@ -39,15 +39,26 @@
 // this keyword: use to refer to the current instance of the class. 
 // It is commonly used to differentiate between instance variables and local variables when they have the same name, 
 // to call other constructors in the same class, and to pass the current object as an argument to another method or constructor.
-
-public class func1 {
-    static class Binary {
-        public static boolean checkNum(int num) {
-            if (num >= 18) {
-                return true;
-            } else {
-                return false;
-            }
-        }
-    }
-}
+// heap- store dynamic value,object,runtime data garbage collector use, 
+// stack memory- static variables,lifo,compile time data,LVT(local variable table) attached to stack 
+//where non static variables are stored?: heap memory
+//func overloading=same name but diff return type and parameters
+//func overriding=(inheritance)
+// block scope: declared inside {} 
+//lexical scope determines accessibility of func or var based on where they define source code
+// parameterized func= which contain same parameters and return typpe
+//non para..=does not take parameters 
+//recursive= method that calls itself to solve a problem
+//pass by value(primitive) data type used for value
+//pass by refernce(non )
+// import java.util.*; 
+// public class func1 {
+//     static int num =10;
+//     public static void add(int num){
+//         System.out.println(func1.num);
+//         System.out.println(num);
+//     }
+//     public static void main(String[] args) {
+//     add(6);
+//     }
+// }
