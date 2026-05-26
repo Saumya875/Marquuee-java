@@ -1,7 +1,8 @@
 //static method and final method does not override
 package Functions;
 // import java.util.*;
-public static int fact(int n){
+public class factorial {
+    public static int fact(int n){
         int fact = 1;
         for(int i=1; i<=n; i++){
             fact *= i;
@@ -23,3 +24,4 @@ public static int fact(int n){
         System.out.println(1);
         System.out.println(2);
     }
+}
