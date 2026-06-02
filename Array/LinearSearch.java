@@ -33,5 +33,4 @@ public class LinearSearch {
         System.out.println(linearSearchVal(arr, size, target));
         sc.close();
      }
-}
-
+ }
