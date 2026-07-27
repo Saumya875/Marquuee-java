@@ -1,0 +1,6 @@
+//comparision based and non comparision based
+//internal vs external comparision ex.of external is insertion sort and external is merge sort..external is used when data is too large to fit in memory and internal is used when data fits in memory.
+//recursive and iterative recursive function calls itself 
+//inplace vs outplace extra space not use in inplace and uses extra space in outplace 
+//stable vs unstable  
+//inversion count is used to check whether the array is sorted or not if inversion count is 0 then array is sorted otherwise not sorted.
